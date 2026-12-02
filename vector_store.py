@@ -22,7 +22,7 @@ collection = client.get_or_create_collection(
 DISTANCE_THRESHOLD = 0.9
 
 # MMR relevance-diversity balan ce
-MMR_LAMBDA = 0.9
+MMR_LAMBDA = 0.5
 
 # Retrieve a larger pool before applying MMR
 CANDIDATE_MULTIPLIER = 3
